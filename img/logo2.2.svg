@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 130" width="380" height="130">
+    <defs>
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@900&amp;display=swap');
+        </style>
+        <linearGradient id="techGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#00BCD4"/>
+            <stop offset="100%" stop-color="#0288D1"/>
+        </linearGradient>
+    </defs>
+
+    <rect x="15" y="25" width="3" height="80" fill="#FF6F00"/>
+
+    <g font-family="Orbitron, sans-serif" font-size="32" font-weight="900" letter-spacing="2">
+        <text x="38" y="60">
+            <tspan fill="#0D1B2A">PROTECHNO</tspan>
+        </text>
+
+        <text x="38" y="100" fill="#0D1B2A">LINE<tspan fill="#FF6F00" dx="6">.UZ</tspan></text>
+    </g>
+</svg>

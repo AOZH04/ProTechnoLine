@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 130" width="320" height="130">
+    <defs>
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@900&amp;display=swap');
+        </style>
+    </defs>
+
+    <g font-family="Orbitron, sans-serif" font-size="32" font-weight="900" letter-spacing="2">
+        <text x="15" y="60" fill="#0D1B2A">PROTECHNO</text>
+
+        <text x="15" y="100" fill="#0D1B2A">LINE<tspan fill="#FF6F00" dx="6">.UZ</tspan></text>
+    </g>
+
+    <rect x="200" y="88" width="60" height="4" fill="#FF6F00"/>
+</svg>
